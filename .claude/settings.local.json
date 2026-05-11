@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/manu/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/1730234c-53c5-48d2-b54f-58acca3c1cd4/800a2d8a-c7bd-4cd4-a551-335bb1fe33b8/skills/docx/scripts/office/**)",
+      "Bash(npm list *)",
+      "Read(//private/tmp/**)",
+      "Bash(npm install *)"
+    ]
+  }
+}
